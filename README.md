@@ -1,4 +1,4 @@
-# DC-to-DC-BUCK-Converter
+# DC to DC BUCK Converter
 
 The project involved the design, simulation, and experimental analysis of a DC–DC buck converter to study its performance under varying operating conditions. The primary objective was to analyze the behavior of circuit waveforms, evaluate the converter’s efficiency, and determine the Total Harmonic Distortion (THD) of the hardware setup.
 
